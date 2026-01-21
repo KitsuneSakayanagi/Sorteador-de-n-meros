@@ -1,0 +1,248 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+body {
+  background: #0b0b0e;
+  color: #ffffff;
+}
+
+/* HEADER */
+.header {
+  padding: 30px 80px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 18px;
+}
+
+.logo-icon {
+  color: #b36cff;
+}
+
+/* LAYOUT */
+.container {
+  display: flex;
+  justify-content: space-between;
+  padding: 60px 80px;
+  gap: 80px;
+}
+
+/* LEFT SIDE */
+.left {
+  max-width: 520px;
+}
+
+.badge {
+  color: #aaaaaa;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.left h1 {
+  font-size: 64px;
+  line-height: 1.1;
+  margin: 20px 0 40px;
+}
+
+.info h3 {
+  color: #b36cff;
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.info p {
+  color: #cccccc;
+  margin-bottom: 24px;
+  line-height: 1.6;
+}
+
+/* RIGHT SIDE */
+.right {
+  max-width: 420px;
+}
+
+.right h2 {
+  margin-bottom: 10px;
+}
+
+.description {
+  color: #aaaaaa;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+/* NUMBER FIELDS */
+.number-fields {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field label {
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #b36cff;
+}
+
+/* INPUT STYLE */
+.field input {
+  width: 90px;
+  height: 55px;
+  background: #131318;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: bold;
+  text-align: center;
+  outline: none;
+  transition: border 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+/* INPUT HOVER */
+.field input:hover {
+  border: 1px solid #b36cff;
+  background: #16161d;
+}
+
+/* INPUT FOCUS */
+.field input:focus {
+  border: 1px solid #b36cff;
+  box-shadow: 0 0 0 2px rgba(179, 108, 255, 0.25);
+  background: #16161d;
+}
+
+/* REMOVE ARROWS - CHROME / EDGE / SAFARI */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* REMOVE ARROWS - FIREFOX */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+/* TOGGLE */
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+  color: #cccccc;
+}
+
+.toggle input {
+  accent-color: #b36cff;
+}
+
+
+/* TOGGLE CONTAINER */
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+/* SWITCH BASE */
+.switch {
+  position: relative;
+  width: 42px;
+  height: 22px;
+}
+
+/* ESCONDE O CHECKBOX REAL */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* FUNDO DO SWITCH */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background-color: #2a2a35;
+  border-radius: 999px;
+  transition: background-color 0.3s;
+}
+
+/* BOLINHA */
+.slider::before {
+  content: "";
+  position: absolute;
+  height: 16px;
+  width: 16px;
+  left: 3px;
+  top: 3px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  transition: transform 0.3s;
+}
+
+/* ATIVO (CHECKED) */
+.switch input:checked + .slider {
+  background-color: #b36cff;
+}
+
+.switch input:checked + .slider::before {
+  transform: translateX(20px);
+}
+
+/* TEXTO */
+.toggle-text {
+  color: #cccccc;
+  font-size: 14px;
+}
+
+
+/* BUTTON */
+.btn {
+  width: 100%;
+  padding: 18px;
+  border: none;
+  border-radius: 12px;
+  background: #1c1c25;
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  transition: background 0.25s ease, transform 0.1s ease;
+}
+
+.btn:hover {
+  background: #2a2a35;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+/* RESULT */
+.result {
+  margin-top: 30px;
+  font-size: 22px;
+  color: #b36cff;
+  text-align: center;
+}
